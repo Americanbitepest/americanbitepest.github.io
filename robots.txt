@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://americanbitepest.github.io/sitemap.xml
