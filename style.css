@@ -65,3 +65,5 @@ footer.site li{margin:.35em 0}
 .copyright{border-top:1px solid rgba(255,255,255,.25);margin-top:22px;padding-top:14px;font-size:.9rem;color:#c9d4cb}
 .wa-float{position:fixed;right:16px;bottom:16px;z-index:60;background:#1faa55;color:#fff;text-decoration:none;font-weight:700;border-radius:999px;padding:13px 20px;box-shadow:0 4px 14px rgba(0,0,0,.3)}
 @media(max-width:480px){body{font-size:16px}.hero h1{font-size:1.7rem}h1{font-size:1.6rem}}
+
+.page-photo{width:100%;height:auto;border-radius:12px;margin:18px 0;display:block}
